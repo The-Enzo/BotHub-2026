@@ -8,7 +8,7 @@ Grab the latest build from the **[Releases](https://github.com/The-Enzo/BotHub-2
 
 ## Documentation
 
-The full framework documentation lives at **[the-enzo.github.io/BotHub-2026](https://the-enzo.github.io/BotHub-2026/)** — covering 150+ subsystems across humanization, combat, skilling, market automation, the offset/patch-day pipeline, and the visual node editor.
+The full framework documentation lives at **https://www.thebotspot.net** — covering 150+ subsystems across humanization, combat, skilling, market automation, the offset/patch-day pipeline, and the visual node editor.
 
 ## Source code
 
